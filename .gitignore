@@ -1,0 +1,15 @@
+# Ignore Node.js dependencies
+Job_portal/node_modules/
+
+# Or simply ignore all node_modules anywhere in repo
+node_modules/
+
+# Java-related ignores
+target/
+*.class
+*.log
+
+# IDE files
+*.iml
+.idea/
+.vscode/
